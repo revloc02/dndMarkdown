@@ -28,6 +28,19 @@ This is a working outline, not a finished adaptation. Details get filled in as t
 - The Duke suspects the trouble runs deeper than it looks. A town can only be that brazenly evil if something powerful stands behind it, and he won't commit troops until he knows what he's facing.
 - **The ask:** he hires the caravan guards as quiet investigators. They are to learn what's really going on around Hommlet, then in Nulb, and report back.
 
+### The Duke's briefing: questions to settle
+
+Not decided yet. These are prompts to think about, roughly in order of importance.
+
+1. **What he actually knows.** The moathouse raiders strike several leagues away and leave no survivors or traces. What reaches Foresthaven is probably just that caravans and travelers keep vanishing in the area and no one knows why. Nulb's open lawlessness is common knowledge.
+2. **What he only half-knows.** Older folk remember the old Temple's defeat years ago. Does the Duke tie that history to Nulb's boldness, or is that the party's first big discovery to bring back to him?
+3. **What he wants, and what he forbids.** "Find out and report" is different from "stop it." Telling them not to start a war he isn't ready for gives the party a real limit to work within.
+4. **Why caravan guards.** They have a believable reason to be on that road, no tie to Foresthaven's army, and he can deny he sent them if it goes badly.
+5. **A contact in Hommlet.** The module already has candidates: Burne and Rufus (building the tower), Elmo, and Otis. Otis already reports to good powers, so he is a natural fit.
+6. **Pay and reporting.** Coin per report, a pardon, land later on? The size of the reward tells the players how worried he is.
+
+The Greyhawk-to-Mystara translation (see Open questions) affects what he can say about the Temple's history.
+
 ---
 
 ## Hommlet
@@ -98,4 +111,5 @@ Not yet decided. Hedrack and the leaders under him get reworked when the party g
 - **The Duke's briefing:** what he tells the party, and what he already knows. (Notes still to come.)
 - **Translating Greyhawk to Mystara:** the module's history, places, and powers need Mystara equivalents. That includes the Battle of Emridy Meadows, Furyondy, Veluna, Verbobonc, St. Cuthbert, the Old Faith, Iuz, and Lolth.
 - **PC backstories:** connect them to the adventure once the characters are finished.
+- **Drow and drow PCs:** if a drow character (such as Xotchl) is in this campaign, decide whether the drow power behind Lareth connects to that character's backstory.
 - Player ideas and choices made at the table go here.
