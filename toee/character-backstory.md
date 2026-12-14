@@ -29,6 +29,14 @@ Each item earns **a Potion of Healing or 50 gp** (your choice).
 | 6 | **Background** | How does your Background fit your character's history? Write a paragraph. If it doesn't fit well, you can change it to one that does. |
 | 7 | **Skills** | For each skill: why does it fit your Backstory, and how did you learn it? *You earn one reward for each skill you write about.* |
 
+**Ideas for why you became an adventurer (item 4).** Pick one, mix a few, or come up with your own.
+
+- **Searching for someone or something:** a missing family member, parents you never knew, a lost family heirloom, or the truth about who you are or where your powers come from.
+- **A quest:** destroy something evil, do a job for a ruler or leader, solve a mystery, help someone in desperate need, or uncover important knowledge.
+- **Revenge:** take back a lost homeland, or hunt down a great enemy.
+- **Outcast or lost:** you can't remember your past, you escaped captivity, or you lost your home and had to flee.
+- **Other:** you have a duty to fulfill, or you're running away from something.
+
 **Questions to help with People (item 5).** You don't have to answer them all. Pick the ones that spark an idea.
 
 - Who raised you? Are they still around, and what would they say about you leaving home?
@@ -39,14 +47,6 @@ Each item earns **a Potion of Healing or 50 gp** (your choice).
 - Is there someone you made a promise to?
 - Is there someone you don't get along with, like a rival, a bully, or an enemy?
 - Is there someone you owe, or who owes you?
-
-**Ideas for why you became an adventurer (item 4).** Pick one, mix a few, or come up with your own.
-
-- **Searching for someone or something:** a missing family member, parents you never knew, a lost family heirloom, or the truth about who you are or where your powers come from.
-- **A quest:** destroy something evil, do a job for a ruler or leader, solve a mystery, help someone in desperate need, or uncover important knowledge.
-- **Revenge:** take back a lost homeland, or hunt down a great enemy.
-- **Outcast or lost:** you can't remember your past, you escaped captivity, or you lost your home and had to flee.
-- **Other:** you have a duty to fulfill, or you're running away from something.
 
 ### Part 3: Who you are inside
 
