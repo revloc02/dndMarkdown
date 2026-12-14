@@ -111,5 +111,4 @@ Not yet decided. Hedrack and the leaders under him get reworked when the party g
 - **The Duke's briefing:** what he tells the party, and what he already knows. (Notes still to come.)
 - **Translating Greyhawk to Mystara:** the module's history, places, and powers need Mystara equivalents. That includes the Battle of Emridy Meadows, Furyondy, Veluna, Verbobonc, St. Cuthbert, the Old Faith, Iuz, and Lolth.
 - **PC backstories:** connect them to the adventure once the characters are finished.
-- **Drow and drow PCs:** if a drow character (such as Xotchl) is in this campaign, decide whether the drow power behind Lareth connects to that character's backstory.
 - Player ideas and choices made at the table go here.
