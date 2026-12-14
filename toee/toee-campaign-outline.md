@@ -10,6 +10,19 @@ This is a working outline, not a finished adaptation. Details get filled in as t
 
 ---
 
+## Players
+
+Four of Forest's kids. Ages are as of December 2026. Some material, such as handouts and summaries, may need to work for the youngest player.
+
+| Player | Age | Character |
+|---|---|---|
+| Nnamdi | 15 | TBD |
+| Christy | 12 | TBD |
+| Eddie | 10 | TBD |
+| Essie | 8 | TBD |
+
+---
+
 ## Design principles
 
 - **Most fights are against monsters.** The Temple's officers, priests, and agents are evil humanoids and monsters, so the party rarely has to ask whether killing them is right.
