@@ -22,9 +22,21 @@ Each item earns **a Potion of Healing or 50 gp** (your choice).
 | # | Item | What to do |
 |---|---|---|
 | 3 | **Hometown** | Where are you from: a city, village, or region? Why did you choose it? What part of town did you grow up in? Who were your parents: commoners, adventurers, nobles? What else is interesting about where you're from? |
-| 4 | **Backstory** | Who is important to you? Why did you become an adventurer? When you were younger, what got you interested in your class? How did you learn your class abilities? |
-| 5 | **Background** | How does your Background fit your character's history? Write a paragraph. If it doesn't fit well, you can change it to one that does. |
-| 6 | **Skills** | For each skill: why does it fit your Backstory, and how did you learn it? *You earn one reward for each skill you write about.* |
+| 4 | **Backstory** | Why did you become an adventurer? When you were younger, what got you interested in your class? How did you learn your class abilities? |
+| 5 | **People** | Who are the important people in your life? Give each one a name and a few words about who they are. Use the questions below for ideas. |
+| 6 | **Background** | How does your Background fit your character's history? Write a paragraph. If it doesn't fit well, you can change it to one that does. |
+| 7 | **Skills** | For each skill: why does it fit your Backstory, and how did you learn it? *You earn one reward for each skill you write about.* |
+
+**Questions to help with People (item 5).** You don't have to answer them all. Pick the ones that spark an idea.
+
+- Who raised you? Are they still around, and what would they say about you leaving home?
+- Who taught you the things you're best at?
+- Who is the one person you would do anything for?
+- Who would worry about you if you didn't come home?
+- Is there someone you lost, or someone you are searching for?
+- Is there someone you made a promise to?
+- Is there someone you don't get along with, like a rival, a bully, or an enemy?
+- Is there someone you owe, or who owes you?
 
 ### Part 3: Who you are inside
 
@@ -32,19 +44,19 @@ For each of these: what are they, and where did they come from in your past? Add
 
 | # | Item |
 |---|---|
-| 7 | **Personality Traits** |
-| 8 | **Ideals** |
-| 9 | **Bonds** |
-| 10 | **Flaws** |
+| 8 | **Personality Traits** |
+| 9 | **Ideals** |
+| 10 | **Bonds** |
+| 11 | **Flaws** |
 
 ### Part 4: Your story so far
 
 | # | Item | What to do |
 |---|---|---|
-| 11 | **A conflict from your past** | Something hard that happened to you and still isn't settled. It drives or influences your character now, or will later. |
-| 12 | **A goal** | Something your character is seeking or working toward. |
-| 13 | **Caravan guard** | How did you come to work as a caravan guard on the road to Hommlet? |
-
+| 12 | **A conflict from your past** | Something hard that happened to you and still isn't settled. It drives or influences your character now, or will later. |
+| 13 | **A goal** | Something your character is seeking or working toward. |
+| 14 | **Another party member** | How do you know at least one other character in the party? What do you think of them? |
+| 15 | **Caravan guard** | How did you come to work as a caravan guard on the road to Hommlet? |
 
 ---
 
