@@ -23,10 +23,13 @@ Each item earns **a Potion of Healing or 50 gp** (your choice).
 | 9 | **A goal** | Something your character is seeking or working toward. |
 | 10 | **Appearance** | Everything about how your character looks. |
 | 11 | **Skills** | For each skill: why does it fit your Backstory, and how did you learn it? *You earn one reward for each skill you write about.* |
+| 12 | **Caravan guard** | How did you come to work as a caravan guard on the road to Hommlet? |
 
 ---
 
 ## Big rewards
+
+**You can start these after every small reward is finished and the DM has approved it.**
 
 | Write about... | Reward |
 |---|---|
