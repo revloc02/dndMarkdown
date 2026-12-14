@@ -14,7 +14,7 @@ Each item earns **a Potion of Healing or 50 gp** (your choice).
 
 | # | Item | What to do |
 |---|---|---|
-| 1 | **Appearance** | Write down your character's details: age, height, weight, eye color, hair color, skin, and anything else people would notice, like scars, tattoos, or clothing. |
+| 1 | **Appearance** | Write down your character's details: gender, age, size, height, weight, eye color, hair color, skin, and anything else people would notice, like scars, tattoos, or clothing. |
 | 2 | **Picture** | Draw a picture of your character, find one online, or make one with AI. |
 
 ### Part 2: Where you come from
@@ -48,15 +48,16 @@ For each of these: what are they, and where did they come from in your past? Add
 | 9 | **Ideals** |
 | 10 | **Bonds** |
 | 11 | **Flaws** |
+| 12 | **Alignment and Faith**: What is your alignment, and why? Do you follow a god, and how did that start? |
 
 ### Part 4: Your story so far
 
 | # | Item | What to do |
 |---|---|---|
-| 12 | **A conflict from your past** | Something hard that happened to you and still isn't settled. It drives or influences your character now, or will later. |
-| 13 | **A goal** | Something your character is seeking or working toward. |
-| 14 | **Another party member** | How do you know at least one other character in the party? What do you think of them? |
-| 15 | **Caravan guard** | How did you come to work as a caravan guard on the road to Hommlet? |
+| 13 | **A conflict from your past** | Something hard that happened to you and still isn't settled. It drives or influences your character now, or will later. |
+| 14 | **A goal** | Something your character is seeking or working toward. |
+| 15 | **Another party member** | How do you know at least one other character in the party? What do you think of them? |
+| 16 | **Caravan guard** | How did you come to work as a caravan guard on the road to Hommlet? |
 
 ---
 
@@ -83,3 +84,4 @@ Learn about the world and share what you learned with the group to earn **bonus 
 ## DM notes
 
 - **Hometown:** the old version pointed players to Daggerford and the Sword Coast. For this campaign, use Foresthaven and the area around it (BECMI Mystara). TBD: what reference material players can use to learn about it.
+- **Faith:** Mystara has Immortals instead of the usual D&D gods. Players need a short list of the Immortals followed around Foresthaven and Hommlet before they can answer item 12. This ties into translating the module's St. Cuthbert and Old Faith (see the campaign outline).
