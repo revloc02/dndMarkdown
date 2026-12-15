@@ -609,13 +609,6 @@ Attempt something extraordinary. Petition the DM to try something wild and power
 
 \pagebreakNum
 
-<style>
-  .phb#p10:after{display:none;}
-</style>
-
-<img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
-
-\pagebreak
 
 <style>
   .phb#p11:after{display:none;}
@@ -1708,13 +1701,21 @@ Any effects that resolve at the **end of a round** are handled here, including s
 <img src='https://www.gmbinder.com/images/I1dFekv.png' style='position:absolute;bottom:0px;right:0px;width:800px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
 
 
+\pagebreakNum
+
+<style>
+  .phb#p29:after{display:none;}
+</style>
+
+<img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
+
 \pagebreak
 
 
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p29:after { display:none; }
+   .phb#p30:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
