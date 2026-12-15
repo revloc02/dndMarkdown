@@ -219,6 +219,20 @@ Think of commissioning high-level magic like commissioning a major construction 
 
 
 
+### Monsters are Monstrous
+
+Monsters in this world are evil. When the party faces gnolls, trolls, the undead, or the servants of dark powers, there is no question of whether fighting them is right. Defeating them makes the world a better, safer place. Players should never have to wonder whether slaying a monster was the wrong thing to do.
+
+Humans and the good races are rarely the enemy. Bandits, cultists, and villainous people do exist, but they are the exception, not the main opposition. Their lives still matter: a defeated person can surrender, be captured, or be brought to justice. Life and decency are worth honoring, even in a game.
+
+<div class='descriptive'>
+
+**DM Note:** When running published adventures, replace human villains with monstrous ones wherever it fits: evil humanoids, monsters disguised as people, or creatures serving dark powers. Keep the adventure's premise and structure intact. Change who the villains are, not what they are doing.
+
+</div>
+
+\pagebreakNum
+
 # Player Etiquette
 
 D&D is a **collaborative** game — you're here to **tell a story together**. That means your job isn't just to be entertained, but to entertain. Put in the effort, and everyone's experience improves. Here are some simple guidelines for making every session great.
