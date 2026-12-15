@@ -6,7 +6,7 @@
 }
 </style>
 
-<img src='https://www.gmbinder.com/images/mFqaTrC.jpg' class='cover-image' style='position:absolute;top:-45px;left:0px;width:825px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />/>
+<img src='https://www.gmbinder.com/images/mFqaTrC.jpg' class='cover-image' style='position:absolute;top:-45px;left:0px;width:825px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
 
 
 
@@ -28,21 +28,27 @@
 ##### _A collection of home brew rules for player driven grittier fantasy in D&D 5E_
 
 ## [Campaign World Setting](#campaign-world-setting)
+## [Player Etiquette](#player-etiquette)
 ## [Dying](#dying)
-####   [Medicine and Healer](#dying-medicine-and-healer)
+####    [Medicine and Healer](#dying-medicine-and-healer)
 ## [Hit Dice](#hit-dice)
-## [Pool Inspiration](#pool-inspiration)
+## [Heroic Favor](#heroic-favor)
 ## [Character Creation](#character-creation)
-####   [Personal Characteristics](#character-creation-personal-characteristics)
-####   [Character Depth](#character-creation-character-depth)
-####   [Optional: Pre-Levels](#character-creation-optional-pre-levels)
+####    [Personal Characteristics](#character-creation-personal-characteristics)
+####    [Character Depth](#character-creation-character-depth)
+####    [Optional: Pre-Levels](#character-creation-optional-pre-levels)
+## [Sundry House Rules](#sundry-house-rules)
 ## [DM Notes](#dm-notes)
-####   [Guidelines for Play](#dm-notes-guidelines-for-play)
-####   [Sundry House Rules](#dm-notes-sundry-house-rules)
-####   [DM Tips](#dm-notes-dm-tips)
+####    [Guidelines for Play](#dm-notes-guidelines-for-play)
+####    [DM Tips](#dm-notes-dm-tips)
 ## [Appendix A: Glossary](#appendix-a-glossary)
-#### [Credits](#appendix-a-glossary-credits)
+## [Appendix B: Example Aspects](#appendix-b-example-aspects)
+## [Appendix C: Game Play ASI Examples](#appendix-c-game-play-asi-examples)
+## [Appendix D: Quirks Tables](#appendix-c-game-play-asi-examples-appendix-d-quirks-tables)
+## [Appendix E: Stunt Examples](#appendix-e-stunt-examples)
+## [Appendix F: House Rule Summaries](#appendix-f-house-rule-summaries)
 ## [Appendix G: Dynamic Initiative](#appendix-g-dynamic-initiative)
+####    [Credits](#dynamic-initiative-lifecycle-credits)
 
 </div>
 
@@ -306,7 +312,7 @@ Exhaustion levels can be removed in the following ways:
 - *Potion of Vitality* removes all exhaustion (RAW)
 - Finishing a long rest reduces exhaustion by one level, provided the creature has eaten and drunk (RAW)
 - A Healer's Kit and a Medicine check can remove an additional Exhaustion level during a long rest (see [Healer's Kit](#dying-medicine-and-healer)) (HBR)
-- Spending Inspiration (see [Pool Inspiration](#pool-inspiration)) can reduce Exhaustion (HBR)
+- Spending Heroic Favor (see [Heroic Favor](#heroic-favor)) can reduce Exhaustion (HBR)
 
 <div class='descriptive'>
 
@@ -690,7 +696,7 @@ As you work through those elements, also consider the following. To get the most
 
 #### Personality Quirks
 
-Personality Quirks are unusual characteristics, weird behaviors, or peculiar habits that add flavor to a character without mechanical impact. Give your character one to three Personality Quirks by choosing, rolling on the Personality Quirk Table (see [Appendix C](#appendix-b-example-aspects-appendix-c-quirks-tables)), rolling on this [DndSpeak Personality Quirks](http://dndspeak.com/2017/12/100-personality-quirks/ "100 Personality Quirks") table, or inventing your own.
+Personality Quirks are unusual characteristics, weird behaviors, or peculiar habits that add flavor to a character without mechanical impact. Give your character one to three Personality Quirks by choosing, rolling on the Personality Quirk Table (see [Appendix D](#appendix-c-game-play-asi-examples-appendix-d-quirks-tables)), rolling on this [DndSpeak Personality Quirks](http://dndspeak.com/2017/12/100-personality-quirks/ "100 Personality Quirks") table, or inventing your own.
 
 #### Character History
 
@@ -857,7 +863,7 @@ Pre-levels never count toward any feature or ability that uses character level a
 * **Fragile:** Pre-level characters are extremely vulnerable — a single successful attack could be fatal. Emphasize that player creativity and ingenuity are their greatest assets, and that running away is often the right call.
 * **Hit Dice:** Pre-level characters may use their HD to heal normally. The DM decides whether pre-level HD carry over to 1st level (not recommended).
 * **Background Proficiencies:** Have characters earn their Background's mechanical features through downtime activities. They should have all of them by level 2 or 3.
-* **ASI:** Look for every opportunity to award Ability Score Increases during play. A natural 20 should trigger an ASI in the associated ability. Creative or entertaining skill checks are also strong candidates. Create as many opportunities as possible for non-lethal dice rolls. (See [Appendix D](#appendix-d-game-play-asi-examples) for examples.)
+* **ASI:** Look for every opportunity to award Ability Score Increases during play. A natural 20 should trigger an ASI in the associated ability. Creative or entertaining skill checks are also strong candidates. Create as many opportunities as possible for non-lethal dice rolls. (See [Appendix C](#appendix-c-game-play-asi-examples) for examples.)
 * **Career ASI:** ASIs are no longer part of standard level advancement. The DM should continue awarding them throughout the entire campaign. Characters should earn roughly 3 ASIs per level up through level 5, and about 2 per level after that. The DM may award ASIs at any level-up milestone.
 
 #### ASI Guideline
