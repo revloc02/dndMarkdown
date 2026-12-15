@@ -1000,11 +1000,11 @@ There are several housekeeping tasks that a DM normally handles that actually co
 * Collecting and redeeming Feature Cards
 * Tracking game time or limited resources (food, ammo, etc.) if it is relevant to the current situation
 
-A favor could be a discount when making a purchase, or a greater potential when rolling for down-time research successes. It could possibly be a redo or adjustment on a declared character action. A favor could be approximately equal to 1/3 of an Inspiration point.
+A favor could be a discount when making a purchase, or a greater potential when rolling for down-time research successes. It could possibly be a redo or adjustment on a declared character action. A favor could be approximately equal to 1/3 of a Heroic Favor point.
 
 <div class='descriptive'>
 
-**DM Note:** If one or more of these Housekeeping items is important to you as the DM you can reward a player more handsomely for completing it. For example, recording the session could be rewarded with a full point of Inspiration.
+**DM Note:** If one or more of these Housekeeping items is important to you as the DM you can reward a player more handsomely for completing it. For example, recording the session could be rewarded with a full point of Heroic Favor.
 
 </div>
 
@@ -1020,7 +1020,7 @@ A favor could be a discount when making a purchase, or a greater potential when 
 
 ##### During the session:
 
-* Frequently **compel characters to invoke Personal Characteristics** and give them Inspiration for doing so.
+* Frequently **compel characters to invoke Personal Characteristics** and give them Heroic Favor for doing so.
 * Encourage the players be **clever** and/or creative.
 * As often as possible describe additional **senses** besides sight (hearing, smell, taste, touch, and inner-feelings).
 * Delegate **housekeeping tasks to players**
@@ -1418,7 +1418,7 @@ Here are some Tier 1 examples:
 
 # Appendix E: Stunt Examples
 
-Stunts are actions modified by the player using Inspiration. **Any action** (attack, movement, spell, reaction) can be **modified into a Stunt** and must be declared before the attempt is made. The modification can be any embellishment to the action that adds an additional desired effect.
+Stunts are actions modified by the player using Heroic Favor. **Any action** (attack, movement, spell, reaction) can be **modified into a Stunt** and must be declared before the attempt is made. The modification can be any embellishment to the action that adds an additional desired effect.
 
 #### The Possibilities Are Endless 
 
@@ -1488,24 +1488,24 @@ For additional combat stunts see [D&D Cinematic Stunts](https://www.dndbeyond.co
  
 # Appendix F: House Rule Summaries
 ___
-> #### Pool Inspiration Summary
-> * Inspiration is a resource shared by the party
-> * The Pool of Inspiration can hold lots of points
-> * Inspiration is obtained by:
+> #### Pool Heroic Favor Summary
+> * Heroic Favor is a resource shared by the party
+> * The Pool of Heroic Favor can hold lots of points
+> * Heroic Favor is obtained by:
 >   * Invoking **Personal Characteristics**
 >   * **Heroic risks**
 >   * **Ingenuity**
->   * **Momentum** - more encounters per day
-> * Inspiration can be used to:
->   * Get **Advantage/Disadvantage** (1)
->   * **Reroll** (1)
->   * **Act Out of Turn** (1)
+>   * **Momentum** — more encounters per day
+>   * DM's decision
+> * Heroic Favor can be used to:
+>   * Get **Advantage** (1)
 >   * Do a **Stunt** (1+)
+>   * **Act Out of Turn** (2)
 >   * Get **Revelation** (2+)
->   * Take an **Extra Action** (3)
->   * **Remove Exhaustion** (4)
->   * **Cheat Death** (5+)
->   * **Recall** a Spell or Special Ability (lvlx2)
+>   * Take an **Extra Action** (4)
+>   * **Remove Exhaustion** (5)
+>   * **Cheat Death** (6+)
+>   * **Recall** a Spell or Special Ability (Lvl x2)
 >   * Something **Special** (X)
 
 ___
