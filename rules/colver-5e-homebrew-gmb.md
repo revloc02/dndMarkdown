@@ -861,7 +861,7 @@ Once you advance through the pre-levels, move on to 1st level with the following
 
 #### After 1st Level
 
-As you continue to level up, **do not** take Ability Score Improvements as listed on the Class Table. These will be awarded by the DM organically during play.
+As you continue to level up, **do not** take Ability Score Improvements as listed on the Class Table. These will be awarded by the DM organically during play. This applies only to characters who began with Pre-Levels; characters who start at 1st level use the Class Table as normal.
 
 Pre-levels never count toward any feature or ability that uses character level as part of its calculation.
 
@@ -871,7 +871,7 @@ Pre-levels never count toward any feature or ability that uses character level a
 * **Hit Dice:** Pre-level characters may use their HD to heal normally. The DM decides whether pre-level HD carry over to 1st level (not recommended).
 * **Background Proficiencies:** Have characters earn their Background's mechanical features through downtime activities. They should have all of them by level 2 or 3.
 * **ASI:** Look for every opportunity to award Ability Score Increases during play. A natural 20 should trigger an ASI in the associated ability. Creative or entertaining skill checks are also strong candidates. Create as many opportunities as possible for non-lethal dice rolls. (See [Appendix C](#appendix-c-game-play-asi-examples) for examples.)
-* **Career ASI:** ASIs are no longer part of standard level advancement. The DM should continue awarding them throughout the entire campaign. Characters should earn roughly 3 ASIs per level up through level 5, and about 2 per level after that. The DM may award ASIs at any level-up milestone.
+* **Career ASI:** For characters who began with Pre-Levels, ASIs are no longer part of standard level advancement. The DM should continue awarding them to those characters throughout the entire campaign. Characters should earn roughly 3 ASIs per level up through level 5, and about 2 per level after that. The DM may award ASIs at any level-up milestone.
 
 #### ASI Guideline
 
