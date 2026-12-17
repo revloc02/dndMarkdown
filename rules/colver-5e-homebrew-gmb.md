@@ -871,6 +871,28 @@ As you continue to level up, **do not** take Ability Score Improvements as liste
 
 Pre-levels never count toward any feature or ability that uses character level as part of its calculation.
 
+---
+
+### Example: Wren of Foresthaven
+
+**Starting out.** Wren is a farmhand with an eye on becoming a Fighter. Her player chooses Half-Orc for her race but holds off on its ability score increases until 1st level. Next she rolls 8 + 1d4 − 1d4 for each ability, in order, and gets Str 9, Dex 7, Con 10, Int 8, Wis 8, Cha 6. That's a total of 48, about average. She begins at Pre-Level A with −500 XP and rolls a d4 for hit points, getting 3. At this stage she has no class features at all.
+
+**Pre-Level A to B.** Wren rolls a natural 20 on a Strength (Athletics) check while hauling a mired cart out of the mud, and the DM awards her an Ability Point in Strength. After 50 XP she reaches Pre-Level B. She rolls another d4 and adds 2 HP, for 5 in total. Then she takes her first Fighter skill, Athletics, and her first Fighter weapon, the spear.
+
+**Pre-Level B to C.** Her proficiency bonus becomes +1. She rolls another d4 and adds 4 HP, for 9 in total. She also gains proficiency in Constitution saving throws and light armor.
+
+**Pre-Level C to D.** She rolls a d4 and adds 1 HP, for 10 in total. Her player chooses Second Wind as the 1st-level Fighter feature she gets early.
+
+**Reaching 1st level.** At 0 XP Wren becomes a 1st-level Fighter. Over the four pre-levels the DM has awarded her 12 Ability Points: Str +3, Con +2, Dex +2, Int +2, Wis +2, Cha +1. That gives her Str 12, Dex 9, Con 12, Int 10, Wis 10, Cha 7, a total of 60. Now she applies her Half-Orc increases, +2 Str and +1 Con, which brings her to Str 14 and Con 13. She rolls 3d10 for hit points and gets 4, 8, and 6. She keeps the 8 and adds her CON modifier of +1, so her pre-level total of 10 becomes 19 HP. She then picks up everything a 1st-level Fighter has that she still lacks:
+- Strength saving throws
+- all armor, shields, and the rest of the Fighter weapons
+- her second Fighter skill
+- Fighting Style
+
+She also takes the bonus feat every character gets at 1st level. Last, she chooses Soldier as the Background she'll work toward. She earns its features later through downtime.
+
+**Going forward.** Wren keeps earning Ability Points through play: about 3 per level up to 5th level, and about 2 per level after that. At 4th level, where a normal Fighter would take an Ability Score Improvement, she gains a feat instead.
+
 ### DM Notes
 
 * **Fragile:** Pre-level characters are extremely vulnerable — a single successful attack could be fatal. Emphasize that player creativity and ingenuity are their greatest assets, and that running away is often the right call.
