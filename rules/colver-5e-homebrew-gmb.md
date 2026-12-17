@@ -848,13 +848,13 @@ Advancement costs are as follows: Pre-Level A to B costs 50 XP, B to C costs 100
 
 #### Hit Points
 
-Roll a d4 for each pre-level. Do not add or subtract your CON modifier at this stage.
+Roll a d4 for each pre-level. Do not add or subtract your CON modifier at this stage. Roll each d4 once; *Double Advantage on HP Rolls* does not apply until 1st level.
 
 #### At 1st Level
 
 Once you advance through the pre-levels, move on to 1st level with the following:
 
-* **Keep pre-level HP:** Do not take maximum HP for 1st level. Instead, roll your class's Hit Die normally, add your CON modifier, and add the result to your pre-level HP total.
+* **Keep pre-level HP:** Do not take maximum HP for 1st level. Instead, roll your class's Hit Die (using *Double Advantage on HP Rolls*), add your CON modifier, and add the result to your pre-level HP total.
 * **Background:** Choose a Background to work toward, but do not take any of its mechanical features yet. You will earn those features through downtime. The DM will facilitate which skills, proficiencies, and equipment you receive.
 * **Racial Ability Scores:** Apply your race's Ability Score Increases now.
 * **Class Features:** Take all remaining 1st level class features you have not yet received.
