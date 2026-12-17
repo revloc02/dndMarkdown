@@ -43,8 +43,8 @@
 ####    [DM Tips](#dm-notes-dm-tips)
 ## [Appendix A: Glossary](#appendix-a-glossary)
 ## [Appendix B: Example Aspects](#appendix-b-example-aspects)
-## [Appendix C: Game Play ASI Examples](#appendix-c-game-play-asi-examples)
-## [Appendix D: Quirks Tables](#appendix-c-game-play-asi-examples-appendix-d-quirks-tables)
+## [Appendix C: Game Play Ability Point Examples](#appendix-c-game-play-ability-point-examples)
+## [Appendix D: Quirks Tables](#appendix-c-game-play-ability-point-examples-appendix-d-quirks-tables)
 ## [Appendix E: Stunt Examples](#appendix-e-stunt-examples)
 ## [Appendix F: House Rule Summaries](#appendix-f-house-rule-summaries)
 ## [Appendix G: Dynamic Initiative](#appendix-g-dynamic-initiative)
@@ -703,7 +703,7 @@ As you work through those elements, also consider the following. To get the most
 
 #### Personality Quirks
 
-Personality Quirks are unusual characteristics, weird behaviors, or peculiar habits that add flavor to a character without mechanical impact. Give your character one to three Personality Quirks by choosing, rolling on the Personality Quirk Table (see [Appendix D](#appendix-c-game-play-asi-examples-appendix-d-quirks-tables)), rolling on this [DndSpeak Personality Quirks](http://dndspeak.com/2017/12/100-personality-quirks/ "100 Personality Quirks") table, or inventing your own.
+Personality Quirks are unusual characteristics, weird behaviors, or peculiar habits that add flavor to a character without mechanical impact. Give your character one to three Personality Quirks by choosing, rolling on the Personality Quirk Table (see [Appendix D](#appendix-c-game-play-ability-point-examples-appendix-d-quirks-tables)), rolling on this [DndSpeak Personality Quirks](http://dndspeak.com/2017/12/100-personality-quirks/ "100 Personality Quirks") table, or inventing your own.
 
 #### Character History
 
@@ -861,7 +861,7 @@ Once you advance through the pre-levels, move on to 1st level with the following
 
 #### After 1st Level
 
-As you continue to level up, **do not** take Ability Score Improvements as listed on the Class Table. These will be awarded by the DM organically during play. This applies only to characters who began with Pre-Levels; characters who start at 1st level use the Class Table as normal.
+As you continue to level up, **do not** take Ability Score Improvements as listed on the Class Table. Instead, the DM awards **Ability Points** during play; each Ability Point increases one ability score by 1. This applies only to characters who began with Pre-Levels; characters who start at 1st level use the Class Table as normal.
 
 **Feats:** At each level where the Class Table would grant an Ability Score Improvement, gain a feat instead.
 
@@ -872,12 +872,12 @@ Pre-levels never count toward any feature or ability that uses character level a
 * **Fragile:** Pre-level characters are extremely vulnerable — a single successful attack could be fatal. Emphasize that player creativity and ingenuity are their greatest assets, and that running away is often the right call.
 * **Hit Dice:** Pre-level characters may use their HD to heal normally. The DM decides whether pre-level HD carry over to 1st level (not recommended).
 * **Background Proficiencies:** Have characters earn their Background's mechanical features through downtime activities. They should have all of them by level 2 or 3.
-* **ASI:** Look for every opportunity to award Ability Score Increases during play. A natural 20 should trigger an ASI in the associated ability. Creative or entertaining skill checks are also strong candidates. Create as many opportunities as possible for non-lethal dice rolls. (See [Appendix C](#appendix-c-game-play-asi-examples) for examples.)
-* **Career ASI:** For characters who began with Pre-Levels, ASIs are no longer part of standard level advancement. The DM should continue awarding them to those characters throughout the entire campaign. Characters should earn roughly 3 ASIs per level up through level 5, and about 2 per level after that. The DM may award ASIs at any level-up milestone.
+* **Ability Points:** Look for every opportunity to award Ability Points during play. A natural 20 should earn an Ability Point in the associated ability. Creative or entertaining skill checks are also strong candidates. Create as many opportunities as possible for non-lethal dice rolls. (See [Appendix C](#appendix-c-game-play-ability-point-examples) for examples.)
+* **Career Ability Points:** For characters who began with Pre-Levels, Ability Points replace the Class Table's Ability Score Improvements. The DM should continue awarding them to those characters throughout the entire campaign. Characters should earn roughly 3 Ability Points per level up through level 5, and about 2 per level after that. The DM may award Ability Points at any level-up milestone.
 
-#### ASI Guideline
+#### Ability Point Guideline
 
-| Level | ~ Total Ability Scores<sup>*</sup> | ~ ASI During Level |
+| Level | ~ Total Ability Scores<sup>*</sup> | ~ Ability Points During Level |
 |:-----:|:-----:|:-----:|
 | A     | 48 | 3 |
 | B     | 51 | 3 |
@@ -1056,7 +1056,8 @@ Whenever the DM has to take some time to look something up or figure something o
 # Appendix A: Glossary
 
 ___
-* **ASI:** Ability Score Improvement. Any increase to an Ability Score of 1 or more points.
+* **Ability Point:** A DM-awarded +1 to one ability score, earned during play. Used in place of the Class Table's Ability Score Improvements by characters who began with Pre-Levels.
+* **ASI:** Ability Score Improvement. The standard 5e class feature that grants +2 to ability scores (or a feat) at certain levels.
 * **Bloodied:** When a creature reaches half its hit points or less it is in the Bloodied state. *Narratively this means that the creature has more than battle fatigue and superficial cuts and bruises, they are wounded in a way that is serious and their life blood is beginning to flow out.*
 * **Broken:** When a creature reaches one quarter of its hit points or less it is in the Broken state. *Narratively this means that the creature has serious injuries, broken bones, and internal damage.*
 * **Bruised:** When a creature reaches three quarters of its hit points or less it is in the Bruised state. *Narratively this means that the creature has cuts and bruises. The damage is mostly just fatigue from the strain of battle.*
@@ -1146,7 +1147,7 @@ Aspects are additional Personality Characteristics that add character to a chara
 
 
 
-# Appendix C: Game Play ASI Examples
+# Appendix C: Game Play Ability Point Examples
 
 ___
 Here are some Pre-level examples:
