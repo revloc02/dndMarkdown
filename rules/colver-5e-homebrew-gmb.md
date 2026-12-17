@@ -820,6 +820,8 @@ Rewards are negotiated with the DM. They can be as simple as XP, or as meaningfu
 
 Pre-Levels add one or more character levels before 1st level, gradually introducing class abilities across several early stages rather than all at once. This creates a slower, more grounded progression leading into full character play.
 
+Expect a different power curve. Pre-Level characters start with lower ability scores than characters built with the standard rules, but they keep earning Ability Points throughout their careers. They typically catch up around 8th–10th level and finish stronger.
+
 #### Choose a Race
 
 Choose a race, but do not apply any racial Ability Score Increases yet.
