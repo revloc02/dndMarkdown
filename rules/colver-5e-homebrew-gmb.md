@@ -631,7 +631,7 @@ Adventurers are exceptional individuals, and their talents reflect that. All cha
 
 ### Double Advantage on HP Rolls
 
-Whenever you level up and roll for hit points, roll 3 Hit Dice and take the highest score. Depending on the results, the DM may offer an additional reroll.
+Whenever you level up and roll for hit points, roll 3 Hit Dice and take the highest score. If the result is poor, the DM may offer one additional reroll. This is entirely at the DM's discretion.
 
 \columnbreak
 
