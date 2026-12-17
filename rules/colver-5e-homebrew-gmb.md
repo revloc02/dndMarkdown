@@ -861,7 +861,7 @@ Once you advance through the pre-levels, move on to 1st level with the following
 
 #### After 1st Level
 
-As you continue to level up, **do not** take Ability Score Improvements as listed on the Class Table. Instead, the DM awards **Ability Points** during play; each Ability Point increases one ability score by 1. This applies only to characters who began with Pre-Levels; characters who start at 1st level use the Class Table as normal.
+As you continue to level up, **do not** take Ability Score Improvements as listed on the Class Table. Instead, the DM awards **Ability Points** during play; each Ability Point increases one ability score by 1, to a maximum of 20. This applies only to characters who began with Pre-Levels; characters who start at 1st level use the Class Table as normal.
 
 **Feats:** At each level where the Class Table would grant an Ability Score Improvement, gain a feat instead.
 
@@ -1056,7 +1056,7 @@ Whenever the DM has to take some time to look something up or figure something o
 # Appendix A: Glossary
 
 ___
-* **Ability Point:** A DM-awarded +1 to one ability score, earned during play. Used in place of the Class Table's Ability Score Improvements by characters who began with Pre-Levels.
+* **Ability Point:** A DM-awarded +1 to one ability score (maximum 20), earned during play. Used in place of the Class Table's Ability Score Improvements by characters who began with Pre-Levels.
 * **ASI:** Ability Score Improvement. The standard 5e class feature that grants +2 to ability scores (or a feat) at certain levels.
 * **Bloodied:** When a creature reaches half its hit points or less it is in the Bloodied state. *Narratively this means that the creature has more than battle fatigue and superficial cuts and bruises, they are wounded in a way that is serious and their life blood is beginning to flow out.*
 * **Broken:** When a creature reaches one quarter of its hit points or less it is in the Broken state. *Narratively this means that the creature has serious injuries, broken bones, and internal damage.*
