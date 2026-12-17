@@ -660,7 +660,7 @@ Choosing an Ancestry means selecting the racial, cultural, and societal forces t
 
 ### Standard
 
-The following is a review of the standard Personality Characteristics.
+The following is a review of the standard Personal Characteristics.
 
 * **Personality Traits** describe what your character likes, past accomplishments, things they dislike or fear, and their general attitude and mannerisms.
 * **Ideals** are the fundamental moral and ethical principles that drive your character. They encompass life goals, core beliefs, and the values you would never betray. What compels you to act? What would move you to sacrifice? What is the single most important thing you strive for?
@@ -671,7 +671,7 @@ The following is a review of the standard Personality Characteristics.
 
 ### Aspects
 
-Aspects are additional Personality Characteristics that add **detail, depth, and breadth** to a character. They can be additional Traits, Ideals, Bonds, or Flaws — or something else entirely. They give players a creative resource to draw from when roleplaying and a foundation for acting in character. Mechanically, a player can invoke an Aspect to make an in-game moment more potent or authentic, and to petition the DM for Heroic Favor. The more Aspects a character has, the easier it is to find one worth invoking.
+Aspects are additional Personal Characteristics that add **detail, depth, and breadth** to a character. They can be additional Traits, Ideals, Bonds, or Flaws — or something else entirely. They give players a creative resource to draw from when roleplaying and a foundation for acting in character. Mechanically, a player can invoke an Aspect to make an in-game moment more potent or authentic, and to petition the DM for Heroic Favor. The more Aspects a character has, the easier it is to find one worth invoking.
 
 #### Creating Aspects
 
@@ -713,7 +713,7 @@ Tell your character's story. Use these questions as a starting point:
 * Where did you grow up, and where are you from?
 * What is your family like? Who are its members?
 * What relationships do you have, and with whom?
-* What was your occupation or hobby? What did your father do?
+* What was your occupation or hobby? What did your family do for a living?
 * What interesting things have happened to you?
 * How did you discover your special powers?
 * How did you acquire the skills and abilities you're proficient in?
@@ -857,7 +857,7 @@ Once you advance through the pre-levels, move on to 1st level with the following
 * **Keep pre-level HP:** Do not take maximum HP for 1st level. Instead, roll your class's Hit Die (using *Double Advantage on HP Rolls*), add your CON modifier, and add the result to your pre-level HP total.
 * **Background:** Choose a Background to work toward, but do not take any of its mechanical features yet. You will earn those features through downtime. The DM will facilitate which skills, proficiencies, and equipment you receive.
 * **Racial Ability Scores:** Apply your race's Ability Score Increases now.
-* **Class Features:** Take all remaining 1st level class features you have not yet received.
+* **Class Features:** Take all remaining 1st level class features you have not yet received, including the rest of your class's skill, saving throw, armor, weapon, and tool proficiencies.
 
 #### After 1st Level
 
@@ -1077,7 +1077,7 @@ ___
 
 # Appendix B: Example Aspects
 
-Aspects are additional Personality Characteristics that add character to a character.
+Aspects are additional Personal Characteristics that add character to a character.
 
 * A Wall is Just a Door That Doesn't Know It
 * Absent minded
