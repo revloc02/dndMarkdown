@@ -687,7 +687,9 @@ Additional guidance on crafting excellent Aspects can be found in the [FATE SRD]
 
 #### Gaining Aspects
 
-Characters should gain a new Aspect roughly **once per level**, though there is no hard limit. Core Aspects may never change, while others will come and go naturally as the story unfolds.
+Characters should gain a new Aspect roughly **once per level**, though there is no hard limit. The player proposes a new Aspect — usually at level-up or after a major story event — and the DM approves it.
+
+With DM approval, a player may mark one or two Aspects as **Core Aspects**. These are central to who the character is and never change. Other Aspects will come and go naturally as the story unfolds.
 
 <img src='https://www.gmbinder.com/images/DT40zzU.jpg' style='position:absolute;bottom:38px;left:-15px;width:896px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
