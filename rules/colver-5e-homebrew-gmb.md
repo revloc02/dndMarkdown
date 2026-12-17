@@ -863,6 +863,8 @@ Once you advance through the pre-levels, move on to 1st level with the following
 
 As you continue to level up, **do not** take Ability Score Improvements as listed on the Class Table. These will be awarded by the DM organically during play. This applies only to characters who began with Pre-Levels; characters who start at 1st level use the Class Table as normal.
 
+**Feats:** At each level where the Class Table would grant an Ability Score Improvement, gain a feat instead.
+
 Pre-levels never count toward any feature or ability that uses character level as part of its calculation.
 
 ### DM Notes
