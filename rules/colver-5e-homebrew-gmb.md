@@ -641,7 +641,7 @@ Players may choose an Ancestry for their character. Functionally this is almost 
 
 Choosing an Ancestry means selecting the racial, cultural, and societal forces that shaped your character — not necessarily their parentage. A human raised by dwarves may claim Dwarven ancestry. A half-elf might choose Human, Elf, or Half-Elf ancestry depending on what influences defined who they became.
 
-***Ability Score Increases.*** As a result of this flexible approach, all racial Ability Score Increases may be distributed to ability scores of your choice. For example, choosing a Half-Orc ancestry lets you increase one ability score by 2 and a different ability score by 1.
+***Ability Score Increases.*** As a result of this flexible approach, all racial Ability Score Increases may be distributed to ability scores of your choice, but no score can receive more than one increase. For example, choosing a Half-Orc ancestry lets you increase one ability score by 2 and a different ability score by 1, and a Human's six +1 increases still go to six different scores.
 
 <img src='https://www.gmbinder.com/images/NfOj7S5.jpg' style='position:absolute;bottom:0px;right:48px;width:720px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1.07)scaleY(1);' />
 
